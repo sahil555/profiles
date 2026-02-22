@@ -1,0 +1,6 @@
+services:
+ profiles:
+   build: .
+   container_name: django-profiles
+   ports:
+     - "8000:8000"
